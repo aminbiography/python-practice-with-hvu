@@ -1,4 +1,4 @@
-# Python Programming Fundamentals     
+# Python Programming Fundamentals       
 
 **Original Source:** Harvard University  
 **Learning Platform:** edX  
