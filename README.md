@@ -1,8 +1,14 @@
 <h1 align="center">aminbiograph | Repository No. 04</h1>
 
-![CS50 Live Lecture – Harvard University](https://raw.githubusercontent.com/aminbiography/python-practice-with-hvu/refs/heads/main/images/Live-CS50x.jpg)
+<h2 align="center">
+  Python Programming & Web Development
+</h2>
 
-# Python Programming & Web Development | Harvard University Live Boot Camp (2022)
+<p align="center">
+  Harvard University Live Boot Camp (2022)
+</p>
+
+![CS50 Live Lecture – Harvard University](https://raw.githubusercontent.com/aminbiography/python-practice-with-hvu/refs/heads/main/images/Live-CS50x.jpg)
 
 A centralized collection of programming exercises, practical code examples, and learning resources from the Harvard University Live Boot Camp, covering Python programming and web development.
 
