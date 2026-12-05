@@ -113,7 +113,7 @@ Open the relevant HTML file in your browser or use the Live Server extension in 
 This repository serves as the central location for my boot camp learning materials, bringing together:
 
 - Python programming exercises
-- HTML and CSS fundamentals
+- HTML and CSS algorithm 
 - SCSS variables, inheritance, and nesting
 - JavaScript examples and practical projects
 
