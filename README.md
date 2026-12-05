@@ -18,7 +18,7 @@ A centralized collection of programming exercises, practical code examples, and 
 
 This repository brings together practical exercises and learning materials developed throughout the boot camp.
 
-Python programming is the primary focus, complemented by web development technologies including HTML5, CSS3, SCSS/Sass, and JavaScript.
+**Python programming is the primary focus,** complemented by web development technologies including HTML5, CSS3, SCSS/Sass, and JavaScript.
 
 **One repository. Multiple technologies. One continuous learning journey.**
 
@@ -59,7 +59,7 @@ Maintainable styling through inheritance and nested selectors.
 - Reusable component styles
 
 ### 5. JavaScript Programming
-JavaScript fundamentals and interactive web development.
+JavaScript algorithm and interactive web development.
 
 - Functions and expressions
 - DOM manipulation and event handling
@@ -72,13 +72,13 @@ JavaScript fundamentals and interactive web development.
 
 | Stage | Technology | Focus |
 |:---:|---|---|
-| 01 | Python | Programming fundamentals |
+| 01 | Python | Programming Algorithm |
 | 02 | Python | Data structures and functions |
 | 03 | Python | Object-oriented programming |
 | 04 | HTML5 & CSS3 | Web structure and styling |
 | 05 | SCSS/Sass | Variables and reusable styles |
 | 06 | SCSS/Sass | Inheritance and nesting |
-| 07 | JavaScript | Programming fundamentals |
+| 07 | JavaScript | Programming Algorithm |
 | 08 | JavaScript | DOM and interactivity |
 
 ## Getting Started
