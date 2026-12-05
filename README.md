@@ -1,5 +1,3 @@
-<h1 align="center">aminbiograph | Repository No. 04</h1>
-
 # Python Programming & Web Development | Harvard University Live Boot Camp
 
 A centralized collection of programming exercises, code examples, and learning resources from the **Harvard University Live Boot Camp**, organized to support a structured learning journey from programming fundamentals to web development.
