@@ -1,77 +1,254 @@
-# Python Programming Fundamentals       
+<h1 align="center">aminbiograph | Repository No. 04</h1>
 
-**Original Source:** Harvard University  
-**Learning Platform:** edX  
-**Program:** Harvard University Live Boot Camp  
-**Repository Maintained By:** Mohammad Aminul Islam  
-**Technology:** Python  
-**Availability:** Free Learning Resource
+# Python Practice & Web Development | Harvard University Live Boot Camp
 
-## Introduction
+A centralized collection of programming exercises, code examples, and learning resources from the **Harvard University Live Boot Camp**, organized to support a structured learning journey from programming fundamentals to web development.
 
-This repository contains Python programming examples and practical exercises originating from Harvard University. The materials cover fundamental Python concepts, data structures, functions, object-oriented programming, and other essential programming techniques.
+**Repository:** [python-practice-with-hvu](https://github.com/aminbiography/python-practice-with-hvu)
 
-## Topics Covered
+---
 
-- Python introduction and variables
-- Data types and basic operations
-- Conditional statements
+## About This Repository
+
+This repository contains practical programming exercises, source code, and learning materials developed during the Harvard University Live Boot Camp.
+
+The boot camp primarily focused on **Python programming**, which remains the central learning area of this repository. Alongside Python, it also includes foundational web development resources covering HTML, CSS, SCSS/Sass, and JavaScript.
+
+Previously, these learning materials were maintained across multiple repositories. To simplify resource management, reduce repository fragmentation, and keep all boot camp materials in one place, the separate HTML, CSS, and JavaScript resources are being consolidated into this repository.
+
+**One repository. Multiple technologies. One continuous learning journey.**
+
+## Learning Areas
+
+### 1. Python Programming
+
+Python is the primary focus of this repository. This section covers programming fundamentals, problem-solving, data structures, and object-oriented programming.
+
+**Topics Covered:**
+
+- Python introduction and syntax
+- Variables, data types, and operators
+- Conditional statements and logical expressions
 - Loops and iteration
 - Functions and lambda expressions
-- Lists, sequences, sets, and dictionaries
-- Python modules
+- Lists, tuples, and sequences
+- Sets and dictionaries
+- Modules and imports
 - Exception handling
 - Object-oriented programming (OOP)
 - Classes, objects, and constructors
 - Python decorators
-- Working with structured data using dictionaries and lists
+- Practical programming exercises
 
-## Practical Examples
+**Practical Examples:**
 
-The repository includes examples such as:
-
-- Basic Python programs and variable operations
-- Conditional logic and loops
-- Working with different Python data structures
-- Defining and using functions
+- Basic Python programs
+- Working with variables and conditions
+- Iteration and data manipulation
+- Function definitions and reusable logic
+- Working with lists and dictionaries
 - Creating classes and objects
-- Managing flight passengers and seat capacity
-- Working with airport information using dictionaries and lists
+- Airport and passenger management examples
 - Exploring decorators, exceptions, and modules
 
-## Learning Approach
+### 2. HTML5 & CSS3
 
-The code examples provide hands-on practice with Python syntax, programming logic, data structures, and object-oriented concepts. Each Python file focuses on specific concepts for learning and reference.
+This section introduces the fundamentals of front-end web development, covering HTML document structure, CSS styling, and responsive layouts.
 
-## Resource Information
+**Topics Covered:**
 
-- **Repository:** [python-practice-with-hvu](https://github.com/aminbiography/python-practice-with-hvu)
-- **Language:** Python
-- **Main Files:** `hello.py`, `variables.py`, `conditions.py`, `loops.py`, `functions.py`, `lists.py`, `sequences.py`, `sets.py`, `dictionaries.py`, `classes0.py`, `classes1.py`, `decorators.py`, `exceptions.py`, `modules.py`, `lambda.py`, `airports.py`
-- **Level:** Beginner to Intermediate
+- HTML document structure and elements
+- Headings, paragraphs, links, and images
+- Lists, tables, and forms
+- HTML attributes
+- CSS selectors, classes, and IDs
+- Colors, typography, and borders
+- CSS positioning and styling
+- Pseudo-classes and pseudo-elements
+- Flexbox and CSS Grid
+- Bootstrap fundamentals
+- Responsive web design
+- Media queries
 
-## How to Run
+### 3. CSS Variables & SCSS/Sass
 
-Make sure Python is installed on your computer. Open a terminal in the repository directory and run an individual file:
+This section explores reusable styling techniques and stylesheet organization using CSS variables and SCSS/Sass.
+
+**Topics Covered:**
+
+- Introduction to CSS variables
+- Defining and using SCSS variables
+- Reusable styling values
+- Connecting external stylesheets
+- Styling HTML elements with variables
+- SCSS compilation
+- Managing colors and typography
+- Organizing stylesheets
+
+### 4. CSS Inheritance & SCSS
+
+This section demonstrates how CSS inheritance and SCSS features help create reusable, maintainable, and consistent styles.
+
+**Topics Covered:**
+
+- CSS inheritance fundamentals
+- CSS class selectors
+- Shared styling rules
+- SCSS placeholder selectors (`%`)
+- SCSS `@extend` directive
+- Reusable component styles
+- Success, warning, and error message styling
+- Compiling SCSS into CSS
+
+### 5. CSS Nesting & SCSS
+
+This section covers nested selectors and parent-child styling relationships using SCSS.
+
+**Topics Covered:**
+
+- Introduction to CSS nesting
+- SCSS nested selectors
+- Parent and child element relationships
+- Nested paragraph and list selectors
+- Styling elements within parent containers
+- Organizing and structuring stylesheets
+
+### 6. JavaScript Programming
+
+This section introduces JavaScript fundamentals and demonstrates how to make web pages interactive through browser-based programming.
+
+**Topics Covered:**
+
+- JavaScript fundamentals
+- Functions and expressions
+- DOM manipulation
+- Element selection
+- Event handling
+- Dynamic HTML styling
+- Buttons and user interactions
+- Counters and increment operations
+- Timers using `setInterval()`
+- Forms and user input
+- Dynamic task management
+- Browser `localStorage`
+- Fetch API
+- External API data retrieval
+- Basic currency exchange examples
+
+**Practical Examples:**
+
+- Hello World
+- Dynamic color changer
+- Interactive counter
+- Currency exchange data retrieval
+- Event handling
+- Automatic counter using intervals
+- Browser local storage
+- Dynamic task list management
+
+---
+
+## Learning Roadmap
+
+The repository brings together different areas of the boot camp into a single learning resource.
+
+| Stage | Learning Area | Main Focus |
+|---|---|---|
+| 01 | Python | Programming fundamentals |
+| 02 | Python | Data structures and functions |
+| 03 | Python | Object-oriented programming |
+| 04 | HTML5 | Web page structure |
+| 05 | CSS3 | Styling and layouts |
+| 06 | SCSS/Sass | Variables and reusable styles |
+| 07 | SCSS/Sass | Inheritance and nesting |
+| 08 | JavaScript | Programming fundamentals |
+| 09 | JavaScript | DOM and interactive web pages |
+
+## Repository Organization
+
+All programming exercises, source files, and supporting learning materials are maintained within this repository.
+
+The resources are organized by technology and learning topic to make them easier to navigate, practice, and maintain.
+
+As the boot camp progresses, additional examples, exercises, and learning materials may be added.
+
+## Getting Started
+
+### Prerequisites
+
+Install the tools required for the technologies you want to practice.
+
+- **Python:** [Download Python](https://www.python.org/downloads/)
+- **Code Editor:** [Visual Studio Code](https://code.visualstudio.com/)
+- **Web Browser:** Chrome, Firefox, or another modern browser
+- **SCSS Compiler:** Sass, when working with SCSS examples
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/aminbiography/python-practice-with-hvu.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd python-practice-with-hvu
+```
+
+### Run Python Examples
+
+Run an individual Python file from the terminal:
 
 ```bash
 python hello.py
 ```
 
-Replace `hello.py` with the name of the Python file you want to execute.
+Replace `hello.py` with the Python file you want to execute.
 
-## Purpose
+### Run HTML, CSS & JavaScript Examples
 
-To preserve and organize practical Python learning examples, strengthen programming fundamentals, and share useful educational references with aspiring programmers.
+Open the relevant HTML file in your web browser or use the Live Server extension in Visual Studio Code.
 
-## Attribution
+For SCSS examples, compile the `.scss` stylesheet into CSS before connecting it to the HTML document.
 
-The original educational resources are from **Harvard University** and were accessed through **edX**. This repository is independently maintained by Mohammad Aminul Islam for learning and reference purposes. It is not an official Harvard University repository.
+---
+
+## Repository Consolidation
+
+To maintain a cleaner and more manageable learning environment, the following learning resources are being brought together:
+
+- Python programming exercises
+- HTML and CSS fundamentals
+- CSS variables and SCSS
+- CSS inheritance and nesting
+- JavaScript fundamentals and practical examples
+
+**The `python-practice-with-hvu` repository is the central and primary location for all these resources.**
+
+This consolidation is intended to reduce the number of separate repositories, simplify navigation, and preserve the complete learning journey in one place.
+
+---
+
+## Learning Resource & Attribution
+
+**Original Learning Source:** Harvard University  
+**Learning Platform:** edX  
+**Program:** Harvard University Live Boot Camp  
+**Repository Maintained By:** Mohammad Aminul Islam  
+**Repository:** [python-practice-with-hvu](https://github.com/aminbiography/python-practice-with-hvu)
+
+These materials are independently maintained for educational, practice, and reference purposes. This repository is not an official Harvard University repository.
+
+---
 
 ## Author
 
 **Mohammad Aminul Islam**
 
+GitHub: [@aminbiography](https://github.com/aminbiography)
+
 ---
 
-#HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #PythonFundamentals #PythonBasics #ObjectOrientedProgramming #PythonFunctions #PythonDataStructures #PythonDecorators #ExceptionHandling #LearnPython #Programming #WebDevelopment
+*Learn. Practice. Build. Repeat.*
+
+#HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #HTML5 #CSS3 #SCSS #Sass #JavaScript #WebDevelopment #Programming #LearningJourney
