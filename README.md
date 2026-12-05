@@ -1,6 +1,6 @@
 <h1 align="center">aminbiograph | Repository No. 04</h1>
 
-# Python Practice & Web Development | Harvard University Live Boot Camp
+# Python Programming & Web Development | Harvard University Live Boot Camp
 
 A centralized collection of programming exercises, code examples, and learning resources from the **Harvard University Live Boot Camp**, organized to support a structured learning journey from programming fundamentals to web development.
 
@@ -12,9 +12,7 @@ A centralized collection of programming exercises, code examples, and learning r
 
 This repository contains practical programming exercises, source code, and learning materials developed during the Harvard University Live Boot Camp.
 
-The boot camp primarily focused on **Python programming**, which remains the central learning area of this repository. Alongside Python, it also includes foundational web development resources covering HTML, CSS, SCSS/Sass, and JavaScript.
-
-Previously, these learning materials were maintained across multiple repositories. To simplify resource management, reduce repository fragmentation, and keep all boot camp materials in one place, the separate HTML, CSS, and JavaScript resources are being consolidated into this repository.
+The boot camp primarily focused on **Python programming**, which remains the central learning area of this repository. Alongside Python, it also includes web development resources covering HTML, CSS, SCSS/Sass, and JavaScript.
 
 **One repository. Multiple technologies. One continuous learning journey.**
 
@@ -154,7 +152,7 @@ The repository brings together different areas of the boot camp into a single le
 
 | Stage | Learning Area | Main Focus |
 |---|---|---|
-| 01 | Python | Programming fundamentals |
+| 01 | Python | Programming Algorithm |
 | 02 | Python | Data structures and functions |
 | 03 | Python | Object-oriented programming |
 | 04 | HTML5 | Web page structure |
@@ -164,13 +162,6 @@ The repository brings together different areas of the boot camp into a single le
 | 08 | JavaScript | Programming fundamentals |
 | 09 | JavaScript | DOM and interactive web pages |
 
-## Repository Organization
-
-All programming exercises, source files, and supporting learning materials are maintained within this repository.
-
-The resources are organized by technology and learning topic to make them easier to navigate, practice, and maintain.
-
-As the boot camp progresses, additional examples, exercises, and learning materials may be added.
 
 ## Getting Started
 
@@ -251,4 +242,4 @@ GitHub: [@aminbiography](https://github.com/aminbiography)
 
 *Learn. Practice. Build. Repeat.*
 
-#HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #HTML5 #CSS3 #SCSS #Sass #JavaScript #WebDevelopment #Programming #LearningJourney
+#HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #HTML5 #CSS3 #SCSS #Sass #JavaScript #WebDevelopment #Programming
