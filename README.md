@@ -130,6 +130,6 @@ GitHub: [@aminbiography](https://github.com/aminbiography)
 
 **Topics:** Python · HTML5 · CSS3 · SCSS/Sass · JavaScript · Web Development · Harvard University · edX  
 
-#HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #HTML5 #CSS3 #SCSS #Sass #JavaScript #WebDevelopment #Programming
+---
 
 #HarvardUniversity #edX #LiveBootCamp #Python #PythonProgramming #HTML5 #CSS3 #SCSS #Sass #JavaScript #WebDevelopment #Programming
