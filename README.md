@@ -1,6 +1,6 @@
 ![CS50 Live Lecture – Harvard University](https://raw.githubusercontent.com/aminbiography/python-practice-with-hvu/refs/heads/main/images/Live-CS50x.jpg)
 
-# Python Programming & Web Development | Harvard University Live Boot Camp
+# Python Programming & Web Development | Harvard University Live Boot Camp (2022)
 
 A centralized collection of programming exercises, practical code examples, and learning resources from the Harvard University Live Boot Camp, covering Python programming and web development.
 
