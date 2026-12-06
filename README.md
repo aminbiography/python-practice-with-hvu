@@ -1,4 +1,9 @@
-<h1 align="center">aminbiograph | Repository No. 04</h1>   
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-04-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 04">
+  <img src="https://img.shields.io/badge/Development-Python%20%26%20Web%20Development-purple?style=for-the-badge" alt="Python Programming & Web Development">
+</p>
+
+---
 
 <h2 align="center">
   Python Programming & Web Development
